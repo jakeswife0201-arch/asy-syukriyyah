@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Koperasi Konsumen Syariah Asy-Syukriyyah | Berkah & Amanah</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --syariah-green: #2e7d32;
+            --syariah-gold: #ffd600;
+            --soft-green: #f1f8e9;
+            --white: #ffffff;
+            --text-gray: #666;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; background-color: #fafafa; color: #333; scroll-behavior: smooth; }
+
+        /* --- NAVIGATION --- */
+        header { background: var(--white); position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        nav { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 15px 2rem; }
+        .logo { font-family: 'Montserrat', sans-serif; font-size: 16px; font-weight: 700; color: var(--syariah-green); text-transform: uppercase; line-height: 1.2; }
+        .logo span { display: block; font-size: 10px; color: var(--text-gray); letter-spacing: 1px; font-weight: 500; }
+
+        /* --- HERO --- */
+        .hero { 
+            background: linear-gradient(rgba(46, 125, 50, 0.8), rgba(46, 125, 50, 0.8)), url('https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?auto=format&fit=crop&w=1350&q=80');
+            height: 30vh; display: flex; align-items: center; justify-content: center; text-align: center; color: white;
+        }
+
+        .container { max-width: 1200px; margin: 0 auto; padding: 40px 2rem; }
+        .section-title { text-align: center; margin-bottom: 30px; }
+        .section-title h2 { font-family: 'Montserrat', sans-serif; color: var(--syariah-green); text-transform: uppercase; font-size: 1.5rem; }
+        .divider { width: 50px; height: 4px; background: var(--syariah-gold); margin: 10px auto; border-radius: 2px; }
+
+        /* --- PRODUCT GRID --- */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 15px; margin-bottom: 30px; }
+        
+        .card {
+            background: var(--white); border: 2px solid #eee; border-radius: 15px; padding: 20px 10px;
+            cursor: pointer; text-align: center; transition: 0.3s; box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+        }
+        .card:hover { transform: translateY(-3px); border-color: var(--syariah-green); }
+        .card.active { border-color: var(--syariah-green); background: var(--soft-green); box-shadow: 0 8px 15px rgba(46, 125, 50, 0.1); }
+        
+        .icon-box { width: 45px; height: 45px; background: #e8f5e9; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--syariah-green); margin: 0 auto 12px; font-size: 18px; }
+        .card h3 { font-size: 12px; color: var(--syariah-green); font-weight: 700; text-transform: uppercase; }
+
+        /* --- DISPLAY BOX --- */
+        .display-box { background: var(--white); padding: 30px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); margin-bottom: 50px; border-left: 8px solid var(--syariah-green); }
+        .badge { background: var(--syariah-gold); color: var(--syariah-green); padding: 5px 15px; border-radius: 50px; font-size: 11px; font-weight: 700; margin-bottom: 10px; display: inline-block; }
+
+        /* --- TABLE --- */
+        .table-res { overflow-x: auto; margin-top: 20px; }
+        table { width: 100%; border-collapse: collapse; font-size: 13px; }
+        table th { background: var(--syariah-green); color: white; padding: 12px; }
+        table td { padding: 10px; border: 1px solid #eee; text-align: center; }
+        .highlight { font-weight: 700; color: var(--syariah-green); background: #f9f9f9; }
+
+        /* --- CALC --- */
+        .calc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 20px; text-align: left; }
+        input { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; margin-top: 5px; font-family: inherit; }
+        .btn-calc { grid-column: span 2; background: var(--syariah-green); color: white; padding: 15px; border: none; border-radius: 8px; font-weight: 700; cursor: pointer; transition: 0.3s; margin-top: 10px; }
+        .btn-calc:hover { background: #1b5e20; }
+
+        footer { background: var(--syariah-green); color: white; padding: 30px; text-align: center; font-size: 12px; }
+
+        @media (max-width: 600px) { .grid { grid-template-columns: 1fr 1fr; } .calc-grid { grid-template-columns: 1fr; } .btn-calc { grid-column: span 1; } }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <div class="logo">
+            <span>KOPERASI KONSUMEN SYARIAH</span>
+            ASY-SYUKRIYYAH
+        </div>
+        <div style="font-size: 18px; color: var(--syariah-green);"><i class="fas fa-bars"></i></div>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h1 style="font-family: Montserrat; font-size: 1.8rem; margin-bottom: 10px;">Layanan Interaktif Kami</h1>
+        <p style="font-size: 14px;">Klik produk untuk melihat simulasi bagi hasil atau angsuran.</p>
+    </div>
+</section>
+
+<div class="container">
+    
+    <div class="section-title" id="simpanan">
+        <h2>8 Produk Simpanan</h2>
+        <div class="divider"></div>
+    </div>
+
+    <div class="grid">
+        <div class="card active" onclick="updateSimpanan('sukarela', this)">
+            <div class="icon-box"><i class="fas fa-wallet"></i></div>
+            <h3>Sukarela</h3>
+        </div>
+        <div class="card" onclick="updateSimpanan('berjangka', this)">
+            <div class="icon-box"><i class="fas fa-gem"></i></div>
+            <h3>Berjangka</h3>
+        </div>
+        <div class="card" onclick="updateSimpanan('haji', this)">
+            <div class="icon-box"><i class="fas fa-kaaba"></i></div>
+            <h3>Haji/Umroh</h3>
+        </div>
+        <div class="card" onclick="updateSimpanan('pendidikan', this)">
+            <div class="icon-box"><i class="fas fa-graduation-cap"></i></div>
+            <h3>Pendidikan</h3>
+        </div>
+        <div class="card" onclick="updateSimpanan('lebaran', this)">
+            <div class="icon-box"><i class="fas fa-moon"></i></div>
+            <h3>Idul Fitri</h3>
+        </div>
+        <div class="card" onclick="updateSimpanan('qurban', this)">
+            <div class="icon-box"><i class="fas fa-cow"></i></div>
+            <h3>Qurban</h3>
+        </div>
+        <div class="card" onclick="updateSimpanan('nikah', this)">
+            <div class="icon-box"><i class="fas fa-ring"></i></div>
+            <h3>Nikah</h3>
+        </div>
+        <div class="card" onclick="updateSimpanan('sembako', this)">
+            <div class="icon-box"><i class="fas fa-shopping-basket"></i></div>
+            <h3>Sembako</h3>
+        </div>
+    </div>
+
+    <div class="display-box" id="box-simpanan">
+        <span class="badge" id="s-akad">AKAD MUDHARABAH (17:83)</span>
+        <h3 id="s-name" style="color: var(--syariah-green); margin-bottom: 5px;">Simpanan Sukarela</h3>
+        <p id="s-desc" style="font-size: 12px; color: #666; margin-bottom: 15px;">Simpanan fleksibel untuk kebutuhan harian.</p>
+        
+        <div class="table-res">
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th><th>Bulan</th><th>Simpanan/Bln</th><th>Total Pokok</th><th>Nisbah</th><th>Bagi Hasil</th><th>Total Akhir</th>
+                    </tr>
+                </thead>
+                <tbody id="s-table-body">
+                    </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="section-title" id="pembiayaan">
+        <h2>4 Produk Pembiayaan</h2>
+        <div class="divider"></div>
+    </div>
+
+    <div class="grid">
+        <div class="card" onclick="updatePembiayaan('pr2', this)">
+            <div class="icon-box"><i class="fas fa-home"></i></div>
+            <h3>PR2 (Renovasi)</h3>
+        </div>
+        <div class="card" onclick="updatePembiayaan('puma', this)">
+            <div class="icon-box"><i class="fas fa-store"></i></div>
+            <h3>PUMA (Modal)</h3>
+        </div>
+        <div class="card" onclick="updatePembiayaan('pendidikan_p', this)">
+            <div class="icon-box"><i class="fas fa-school"></i></div>
+            <h3>Pendidikan</h3>
+        </div>
+        <div class="card" onclick="updatePembiayaan('elektronik', this)">
+            <div class="icon-box"><i class="fas fa-mobile-alt"></i></div>
+            <h3>Elektronik</h3>
+        </div>
+    </div>
+
+    <div class="display-box" id="box-pembiayaan" style="display:none; border-left-color: var(--syariah-gold);">
+        <span class="badge" id="p-akad">AKAD MURABAHAH</span>
+        <h3 id="p-name" style="color: var(--syariah-green);">Pembiayaan PR2</h3>
+        
+        <div class="calc-grid">
+            <div>
+                <label style="font-size:12px; font-weight:600;">Jumlah (Rp)</label>
+                <input type="number" id="p-amount" placeholder="Contoh: 10000000">
+            </div>
+            <div>
+                <label style="font-size:12px; font-weight:600;">Tenor (Bulan)</label>
+                <input type="number" id="p-tenor" placeholder="Contoh: 12">
+            </div>
+            <button class="btn-calc" onclick="kalkulasi()">CEK ANGSURAN</button>
+        </div>
+        <div id="p-result" style="margin-top:20px; padding:15px; background:var(--soft-green); border-radius:10px; display:none; text-align:center;"></div>
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Koperasi Konsumen Syariah Asy-Syukriyyah. Tangerang.</p>
+</footer>
+
+<script>
+    const simpananData = {
+        sukarela: { n: "Simpanan Sukarela", a: "MUDHARABAH (17:83)", d: "Berdasarkan brosur resmi, nisbah anggota 17%.", r: [[1,12,"28.000","336.000","17:83","6.229","342.229"],[2,12,"1.000.000","12.000.000","17:83","222.463","12.222.463"]] },
+        berjangka: { n: "Simpanan Berjangka", a: "MUDHARABAH (40:60)", d: "Simpanan investasi dengan jangka waktu tertentu.", r: [[1,12,"10.000.000","10.000.000","40:60","450.000","10.450.000"]] },
+        haji: { n: "Simpanan Haji/Umroh", a: "MUDHARABAH (20:80)", d: "Perencanaan dana ibadah ke tanah suci.", r: [[1,24,"500.000","12.000.000","20:80","250.000","12.250.000"]] },
+        pendidikan: { n: "Simpanan Pendidikan", a: "MUDHARABAH (20:80)", d: "Tabungan terencana untuk sekolah anak.", r: [[1,12,"200.000","2.400.000","20:80","48.000","2.448.000"]] },
+        lebaran: { n: "Simpanan Idul Fitri", a: "WADIAH", d: "Simpanan untuk persiapan hari raya.", r: [[1,10,"100.000","1.000.000","Bonus","Bonus","1.020.000"]] },
+        qurban: { n: "Simpanan Qurban", a: "WADIAH", d: "Cicilan hewan qurban tahunan.", r: [[1,12,"250.000","3.000.000","Bonus","Bonus","3.000.000"]] },
+        nikah: { n: "Simpanan Nikah", a: "MUDHARABAH", d: "Persiapan biaya walimah.", r: [[1,24,"500.000","12.000.000","20:80","300.000","12.300.000"]] },
+        sembako: { n: "Sembako Rumah Tangga", a: "WADIAH", d: "Simpanan belanja pangan pokok.", r: [[1,12,"50.000","600.000","Bonus","Bonus","610.000"]] }
+    };
+
+    const pembiayaanData = {
+        pr2: { n: "Renovasi Rumah (PR2)", a: "MURABAHAH", m: 0.10 },
+        puma: { n: "Modal Usaha (PUMA)", a: "MURABAHAH", m: 0.12 },
+        pendidikan_p: { n: "Pembiayaan Pendidikan", a: "MURABAHAH", m: 0.10 },
+        elektronik: { n: "Pembiayaan Elektronik", a: "MURABAHAH", m: 0.15 }
+    };
+
+    let currentMargin = 0.10;
+
+    function updateSimpanan(key, el) {
+        resetActive();
+        el.classList.add('active');
+        const data = simpananData[key];
+        document.getElementById('s-name').innerText = data.n;
+        document.getElementById('s-akad').innerText = "AKAD " + data.a;
+        document.getElementById('s-desc').innerText = data.d;
+        let rows = "";
+        data.r.forEach(v => {
+            rows += `<tr><td>${v[0]}</td><td>${v[1]}</td><td>Rp ${v[2]}</td><td>Rp ${v[3]}</td><td>${v[4]}</td><td>Rp ${v[5]}</td><td class="highlight">Rp ${v[6]}</td></tr>`;
+        });
+        document.getElementById('s-table-body').innerHTML = rows;
+    }
+
+    function updatePembiayaan(key, el) {
+        resetActive();
+        el.classList.add('active');
+        document.getElementById('box-pembiayaan').style.display = 'block';
+        const data = pembiayaanData[key];
+        document.getElementById('p-name').innerText = data.n;
+        document.getElementById('p-akad').innerText = "AKAD " + data.a;
+        currentMargin = data.m;
+        document.getElementById('p-result').style.display = 'none';
+        window.scrollTo({ top: document.getElementById('box-pembiayaan').offsetTop - 100, behavior: 'smooth' });
+    }
+
+    function kalkulasi() {
+        const amt = document.getElementById('p-amount').value;
+        const tnr = document.getElementById('p-tenor').value;
+        if (amt > 0 && tnr > 0) {
+            const totalMargin = amt * currentMargin * (tnr/12);
+            const totalHutang = parseFloat(amt) + totalMargin;
+            const angsuran = totalHutang / tnr;
+            const res = document.getElementById('p-result');
+            res.style.display = 'block';
+            res.innerHTML = `<small>Estimasi Angsuran/Bulan:</small><br><b style="font-size:1.5rem; color:var(--syariah-green)">Rp ${Math.round(angsuran).toLocaleString('id-ID')}</b><br><small>Total Pengembalian: Rp ${Math.round(totalHutang).toLocaleString('id-ID')}</small>`;
+        }
+    }
+
+    function resetActive() { document.querySelectorAll('.card').forEach(c => c.classList.remove('active')); }
+
+    window.onload = () => updateSimpanan('sukarela', document.querySelector('.card'));
+</script>
+
+</body>
+</html>
